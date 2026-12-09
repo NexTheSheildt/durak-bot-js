@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Дурак · Партия с ботом</title><link rel="stylesheet" href="demo.css">
+<main><h1>Дурак</h1>
+<form id="settings"><label>Правила <select name="variant"><option value="throw">Подкидной</option><option value="transfer">Переводной</option></select></label>
+<label>Колода <select name="size"><option>36</option><option>52</option></select></label>
+<label>Соперник <select name="level"><option value="easy">Лёгкий</option><option value="medium" selected>Средний</option><option value="hard">Сложный</option><option value="expert">Эксперт</option></select></label>
+<button>Раздать заново</button></form>
+<section class="felt"><p id="info"></p><h2>Стол</h2><div id="table"></div>
+<h2>Твоя рука</h2><div id="hand"></div></section>
+<p id="status" role="status"></p><div id="actions" aria-label="Доступные ходы"></div></main>
+<script src="durak.browser.js"></script><script src="demo.js"></script>
+</html>

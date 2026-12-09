@@ -1,0 +1,17 @@
+/* Изображения всех карт хранятся на одном листе, 14 столбцов × 4 строки. */
+* { box-sizing: border-box }
+body { margin: 0; background: #101f1c; color: #fff6db; font: 1rem/1.5 system-ui, sans-serif }
+main { width: min(100%, 50rem); margin: auto; padding: 1.2rem }
+h1, h2 { font-family: Georgia, serif }
+h1 { margin: 0 0 .7rem; font-size: 2.8rem }
+h2 { font-size: 1.25rem; margin: .6rem 0 }
+form, #actions, #table, #hand { display: flex; flex-wrap: wrap; align-items: end; gap: .5rem }
+label { display: grid; gap: .25rem }
+button, select { font: inherit; background: #ffebba; color: #281e13; border: 1px solid #aa8752; border-radius: .4rem; padding: .45rem .65rem }
+button { cursor: pointer }
+button:focus-visible, select:focus-visible { outline: 3px solid #9edbff }
+.felt { margin-top: 1rem; padding: 1rem; border: 2px solid #a48d59; border-radius: .65rem; background: #19493c }
+#info { margin: 0 }
+#table { min-height: 5.4rem; align-items: center }
+.card { display: inline-block; vertical-align: middle; width: clamp(2.6rem,9vw,4rem); aspect-ratio: 154/224; border-radius: .25rem; background: url(assets/cards.webp) no-repeat; background-size: 1400% 400% }
+.pair .card + .card { margin-left: -1.6rem; transform: translateY(.3rem) rotate(7deg) }
